@@ -1,0 +1,485 @@
+intent,user_input,bot_response
+anxiety,"fear, and it makes me uneasy",I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+greeting,i need help dealing with hello,Hello! I’m glad you reached out today.
+stress_academic,"deadlines, i feel worse","Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+anxiety,"panic, i feel worse","That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+crisis_help,"give up, i feel worse",I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+gratitude,really grateful for your help,It means a lot that you shared this with me
+stress_academic,i cannot focus on my studies,Its okay we can set small focus goals
+peer_support,please understand me,Yes I understand you and I am here
+crisis_help,give up has been really difficult for me to handle,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+gratitude,gratitude anymore,Your gratitude means a lot. I’m glad we could share this space together.
+peer_support,anyone who gets what im going through,Yes I get you and I am here
+sadness,lonely has been really difficult for me to handle,That sounds really heavy. Your feelings are valid and you are worthy of care.
+resource_request,please share a mental health helpline number,Sure you can use your local helpline number for support
+crisis_help,end my life,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+crisis_help,kill myself,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+anxiety,"can't breathe, and it makes me uneasy",I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+resource_request,"apps, and it makes me uneasy",That’s a great step forward. I can share grounding techniques and resources that may help.
+resource_request,tools anymore,That’s a great step forward. I can share grounding techniques and resources that may help.
+counselor_booking,professional help has been really difficult for me to handle,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,therapist,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+sadness,empty has been really difficult for me to handle,That sounds really heavy. Your feelings are valid and you are worthy of care.
+gratitude,thanks buddy,No problem I am here for you
+crisis_help,"kill myself, i feel worse","Your life has value, and I want you safe. Please connect with crisis support immediately."
+stress_academic,exams has been really difficult for me to handle,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+peer_support,i want to open up to someone,You can open up to me safely
+resource_request,where can i find guides or techniques to cope?,That’s a great step forward. I can share grounding techniques and resources that may help.
+counselor_booking,appointment is affecting me deeply and i need support,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+greeting,i'm doing great today,"Hi there, it’s good to hear from you."
+sadness,life has no joy anymore,I hear your pain. You are not alone and your life has meaning.
+gratitude,kindness anymore,Your gratitude means a lot. I’m glad we could share this space together.
+greeting,"how are you, i feel worse","Hi there, it’s good to hear from you."
+resource_request,any links for stress management guides,You can explore trusted guides on stress management from health sites
+peer_support,help someone has been really difficult for me to handle,I admire your compassion. Encouraging them to seek support could be helpful.
+resource_request,ways to cope is affecting me deeply and i need support,That’s a great step forward. I can share grounding techniques and resources that may help.
+resource_request,can you share books for stress help,Yes here are some recommended books for stress help
+gratitude,thanks is affecting me deeply and i need support,Thank you for your kind words—I’m grateful for your trust.
+resource_request,"hotline, and it makes me uneasy",Looking for resources is wise. I can point you toward helpful options.
+counselor_booking,therapist has been really difficult for me to handle,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+sadness,broken is affecting me deeply and i need support,I hear your pain. You are not alone and your life has meaning.
+crisis_help,can't go on,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+peer_support,hello i just need someone to listen right now,Of course Im here to listen and support you
+peer_support,looking for a friend to chat,You can chat with me anytime
+peer_support,i want company not advice,I will just be with you no advice
+sadness,i need help dealing with hopeless,I hear your pain. You are not alone and your life has meaning.
+gratitude,gratitude is affecting me deeply and i need support,Thank you for your kind words—I’m grateful for your trust.
+greeting,i need help dealing with how are you,"Hey, I appreciate you checking in—it means a lot."
+stress_academic,academic pressure is crushing me,You are not alone in this lets plan together
+resource_request,techniques anymore,That’s a great step forward. I can share grounding techniques and resources that may help.
+peer_support,i need help dealing with how do i comfort,It’s kind of you to support your friend. Listening without judgment can help a lot.
+stress_academic,i need help dealing with exams,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+crisis_help,"suicide, and it makes me uneasy","Your life has value, and I want you safe. Please connect with crisis support immediately."
+peer_support,i want to talk about my feelings,Im ready to listen to your feelings
+anxiety,anxious has been really difficult for me to handle,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+peer_support,"my friend has anxiety, i feel worse",I admire your compassion. Encouraging them to seek support could be helpful.
+peer_support,i need help dealing with worried about a friend,I admire your compassion. Encouraging them to seek support could be helpful.
+resource_request,"techniques, i feel worse",That’s a great step forward. I can share grounding techniques and resources that may help.
+peer_support,help someone is affecting me deeply and i need support,Your care for your friend is meaningful. Being present can make a difference.
+anxiety,i need help dealing with fear,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+greeting,how are you is affecting me deeply and i need support,Hello! I’m glad you reached out today.
+sadness,"worthless, and it makes me uneasy",I hear your pain. You are not alone and your life has meaning.
+anxiety,i need help dealing with tight chest,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+counselor_booking,"counselor, i feel worse",It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+counselor_booking,counselor has been really difficult for me to handle,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+counselor_booking,professional help is affecting me deeply and i need support,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+greeting,hello buddy,Hey good to see you how can I help
+gratitude,"thanks, i feel worse",Your gratitude means a lot. I’m glad we could share this space together.
+anxiety,panic has been really difficult for me to handle,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+crisis_help,kill myself has been really difficult for me to handle,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+sadness,everything feels empty,You are not alone in this emptiness
+counselor_booking,session has been really difficult for me to handle,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+anxiety,"can't breathe, i feel worse","That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+gratitude,"kindness, and it makes me uneasy",Your gratitude means a lot. I’m glad we could share this space together.
+stress_academic,classwork is too much,We can create a manageable schedule
+anxiety,"mind racing, and it makes me uneasy",I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+sadness,i need help dealing with empty,That sounds really heavy. Your feelings are valid and you are worthy of care.
+gratitude,"gratitude, and it makes me uneasy",Thank you for your kind words—I’m grateful for your trust.
+sadness,"broken, and it makes me uneasy",I hear your pain. You are not alone and your life has meaning.
+gratitude,value your support is affecting me deeply and i need support,Your gratitude means a lot. I’m glad we could share this space together.
+resource_request,help with stress is affecting me deeply and i need support,Looking for resources is wise. I can point you toward helpful options.
+anxiety,overthinking has been really difficult for me to handle,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+sadness,"meaningless, and it makes me uneasy",I hear your pain. You are not alone and your life has meaning.
+crisis_help,"end my life, and it makes me uneasy","Your life has value, and I want you safe. Please connect with crisis support immediately."
+crisis_help,"suicide, i feel worse",I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+counselor_booking,counselor is affecting me deeply and i need support,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+crisis_help,life is pointless,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+peer_support,anyone to talk to right now,Yes Im here to talk and support you
+sadness,life has no joy,It takes strength to share this. You matter and your feelings are important.
+peer_support,"worried about a friend, and it makes me uneasy",Your care for your friend is meaningful. Being present can make a difference.
+resource_request,hotline has been really difficult for me to handle,I’m glad you asked. Here are some support tools and groups you can explore.
+stress_academic,deadlines has been really difficult for me to handle,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+stress_academic,exams are stressing me out,Exams can be overwhelming lets plan one step at a time
+anxiety,fear anymore,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+resource_request,"apps, i feel worse",That’s a great step forward. I can share grounding techniques and resources that may help.
+gratitude,i need help dealing with value your support,Thank you for your kind words—I’m grateful for your trust.
+crisis_help,i need urgent help right now,Please connect to your local helpline right now
+stress_academic,academic pressure has been really difficult for me to handle,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+counselor_booking,"appointment, and it makes me uneasy",It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+peer_support,just need someone by my side,You are not alone I am here
+counselor_booking,schedule,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+stress_academic,so many assignments are due and i feel pressure,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+peer_support,can we just talk casually,I would love to chat casually with you
+stress_academic,grades,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+peer_support,bhai baat karni hai,Han bilkul main sun raha hoon
+gratitude,value your support,Your gratitude means a lot. I’m glad we could share this space together.
+resource_request,where to find free counseling sessions,Some communities offer free counseling sessions you can explore
+sadness,cry,That sounds really heavy. Your feelings are valid and you are worthy of care.
+counselor_booking,"professional help, and it makes me uneasy",Acknowledging this need is powerful. I can help you take the first step toward counseling.
+greeting,hello everyone,Hi welcome how can I help
+stress_academic,i need help dealing with study makes me anxious,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+peer_support,i feel like sharing with a peer,Sure share with me I am here
+peer_support,i need help dealing with help someone,I admire your compassion. Encouraging them to seek support could be helpful.
+peer_support,i need help dealing with support my friend,It’s kind of you to support your friend. Listening without judgment can help a lot.
+resource_request,give me websites with mental health support,You can visit trusted health websites for support
+counselor_booking,counselor,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+counselor_booking,therapist is affecting me deeply and i need support,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,therapy has been really difficult for me to handle,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+anxiety,"overthinking, and it makes me uneasy","That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+resource_request,i need help dealing with apps,Looking for resources is wise. I can point you toward helpful options.
+stress_academic,"tests, i feel worse",Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+sadness,broken anymore,I hear your pain. You are not alone and your life has meaning.
+anxiety,tight chest anymore,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+stress_academic,study makes me anxious has been really difficult for me to handle,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+crisis_help,"kill myself, and it makes me uneasy","Your life has value, and I want you safe. Please connect with crisis support immediately."
+gratitude,"value your support, i feel worse",Your gratitude means a lot. I’m glad we could share this space together.
+crisis_help,"life is pointless, and it makes me uneasy",I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+peer_support,koi hai jo baat sun sake,Main yahin hoon tumhari baat sunne ke liye
+gratitude,"kindness, i feel worse",I appreciate you too—your openness makes this meaningful.
+stress_academic,grades anymore,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+sadness,"cry, and it makes me uneasy",I hear your pain. You are not alone and your life has meaning.
+peer_support,dost please listen,Im your dost and I am listening
+greeting,"wanted to check in, i feel worse",Hello! I’m glad you reached out today.
+crisis_help,suicide has been really difficult for me to handle,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+stress_academic,"assignments, and it makes me uneasy","Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+crisis_help,suicide is affecting me deeply and i need support,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+gratitude,appreciate,Your gratitude means a lot. I’m glad we could share this space together.
+resource_request,resources is affecting me deeply and i need support,I’m glad you asked. Here are some support tools and groups you can explore.
+resource_request,techniques is affecting me deeply and i need support,That’s a great step forward. I can share grounding techniques and resources that may help.
+crisis_help,give up anymore,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+crisis_help,everything feels overwhelming and i need urgent help,It sounds serious please connect with a crisis helpline or trusted person right now
+gratitude,i need help dealing with appreciate,Your gratitude means a lot. I’m glad we could share this space together.
+peer_support,i need help dealing with my friend,It’s kind of you to support your friend. Listening without judgment can help a lot.
+crisis_help,i need help dealing with give up,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+gratitude,i need help dealing with kindness,Thank you for your kind words—I’m grateful for your trust.
+resource_request,support groups is affecting me deeply and i need support,I’m glad you asked. Here are some support tools and groups you can explore.
+anxiety,can't breathe has been really difficult for me to handle,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+resource_request,"resources, and it makes me uneasy",That’s a great step forward. I can share grounding techniques and resources that may help.
+greeting,hello anymore,"Hi there, it’s good to hear from you."
+gratitude,kindness has been really difficult for me to handle,Your gratitude means a lot. I’m glad we could share this space together.
+anxiety,fear,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+peer_support,feel like sharing with a friend,Sure share with me Im your friend
+crisis_help,life is pointless anymore,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+counselor_booking,"therapy, and it makes me uneasy",Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,"therapy, i feel worse",Acknowledging this need is powerful. I can help you take the first step toward counseling.
+crisis_help,i need emergency help for my feelings,Please contact a crisis line or emergency support
+peer_support,need someone to be with me,Im here for you always
+anxiety,"tight chest, and it makes me uneasy",I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+counselor_booking,therapist anymore,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+sadness,meaningless,It takes strength to share this. You matter and your feelings are important.
+anxiety,im restless about results,Results are uncertain but you can prepare calmly
+peer_support,my friend has anxiety anymore,Your care for your friend is meaningful. Being present can make a difference.
+sadness,i feel disappointed in life,That sounds painful I am here with you
+resource_request,"tools, and it makes me uneasy",I’m glad you asked. Here are some support tools and groups you can explore.
+resource_request,"support groups, i feel worse",I’m glad you asked. Here are some support tools and groups you can explore.
+resource_request,need a link to time management resources,Yes here are resources for time management
+resource_request,"ways to cope, and it makes me uneasy",I’m glad you asked. Here are some support tools and groups you can explore.
+peer_support,i need support from someone like me,You are supported by me always
+sadness,lonely anymore,That sounds really heavy. Your feelings are valid and you are worthy of care.
+resource_request,support groups,That’s a great step forward. I can share grounding techniques and resources that may help.
+anxiety,panic is affecting me deeply and i need support,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+sadness,cry has been really difficult for me to handle,It takes strength to share this. You matter and your feelings are important.
+sadness,"empty, and it makes me uneasy",That sounds really heavy. Your feelings are valid and you are worthy of care.
+counselor_booking,"counselor, and it makes me uneasy",It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+peer_support,how do i comfort is affecting me deeply and i need support,I admire your compassion. Encouraging them to seek support could be helpful.
+anxiety,"losing control, i feel worse",I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+resource_request,apps anymore,Looking for resources is wise. I can point you toward helpful options.
+sadness,"life has no joy, i feel worse",That sounds really heavy. Your feelings are valid and you are worthy of care.
+resource_request,ways to cope,I’m glad you asked. Here are some support tools and groups you can explore.
+counselor_booking,schedule is affecting me deeply and i need support,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+resource_request,can i get online therapy options,Yes there are safe platforms for online therapy
+stress_academic,school stress,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+counselor_booking,"session, and it makes me uneasy",Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+gratitude,thanks for helping me,You are welcome I am glad to support you
+stress_academic,"exams, and it makes me uneasy","Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+stress_academic,"study makes me anxious, i feel worse","Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+greeting,feeling good and just checking in,"Hi there, it’s good to hear from you."
+gratitude,thanks a lot,Happy to support you always
+counselor_booking,session,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+greeting,namaste,Namaste how are you doing
+sadness,empty is affecting me deeply and i need support,I hear your pain. You are not alone and your life has meaning.
+resource_request,where can i find meditation guides,You can access free meditation guides online
+peer_support,"how do i comfort, and it makes me uneasy",I admire your compassion. Encouraging them to seek support could be helpful.
+peer_support,"my friend, and it makes me uneasy",Your care for your friend is meaningful. Being present can make a difference.
+resource_request,"hotline, i feel worse",That’s a great step forward. I can share grounding techniques and resources that may help.
+stress_academic,study makes me anxious,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+peer_support,can i talk to a peer supporter?,Your care for your peer community matters. A support group or peer mentor could help.
+crisis_help,i need help dealing with suicide,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+crisis_help,i feel unsafe with my thoughts,Please reach out to an emergency contact now
+anxiety,"overthinking, i feel worse",I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+resource_request,i need help dealing with tools,Looking for resources is wise. I can point you toward helpful options.
+sadness,worthless,It takes strength to share this. You matter and your feelings are important.
+peer_support,"support my friend, and it makes me uneasy",I admire your compassion. Encouraging them to seek support could be helpful.
+peer_support,"help someone, and it makes me uneasy",Your care for your friend is meaningful. Being present can make a difference.
+peer_support,worried about a friend,Your care for your friend is meaningful. Being present can make a difference.
+stress_academic,assignments is affecting me deeply and i need support,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+stress_academic,i need help dealing with school stress,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+anxiety,mind racing,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+sadness,nobody cares about me,You are cared for and valued
+peer_support,worried about a friend anymore,It’s kind of you to support your friend. Listening without judgment can help a lot.
+gratitude,grateful,Thank you for your kind words—I’m grateful for your trust.
+crisis_help,i need help dealing with life is pointless,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+sadness,meaningless anymore,That sounds really heavy. Your feelings are valid and you are worthy of care.
+sadness,i need help dealing with life has no joy,I hear your pain. You are not alone and your life has meaning.
+peer_support,i want to talk to someone my age,Peer support can help. Would connecting with a support group be useful?
+counselor_booking,i need help dealing with book,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+stress_academic,study makes me anxious anymore,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+crisis_help,don't want to live is affecting me deeply and i need support,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+greeting,hello has been really difficult for me to handle,"Hi there, it’s good to hear from you."
+greeting,wanted to check in has been really difficult for me to handle,Hello! I’m glad you reached out today.
+greeting,i need help dealing with wanted to check in,"Hey, I appreciate you checking in—it means a lot."
+resource_request,tools has been really difficult for me to handle,Looking for resources is wise. I can point you toward helpful options.
+stress_academic,my grades are slipping and i'm stressed,Let’s break tasks down. What’s the next small step for coursework or study?
+resource_request,i need help dealing with ways to cope,Looking for resources is wise. I can point you toward helpful options.
+sadness,"empty, i feel worse",I hear your pain. You are not alone and your life has meaning.
+sadness,broken has been really difficult for me to handle,It takes strength to share this. You matter and your feelings are important.
+counselor_booking,schedule has been really difficult for me to handle,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+anxiety,losing control has been really difficult for me to handle,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+resource_request,"ways to cope, i feel worse",That’s a great step forward. I can share grounding techniques and resources that may help.
+stress_academic,grades has been really difficult for me to handle,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+peer_support,worried about a friend has been really difficult for me to handle,I admire your compassion. Encouraging them to seek support could be helpful.
+anxiety,overthinking anymore,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+greeting,yo man,Yo good to see you
+resource_request,i need links to academic study material,Here are trusted sites for academic study materials
+gratitude,grateful has been really difficult for me to handle,Thank you for your kind words—I’m grateful for your trust.
+counselor_booking,therapy anymore,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+gratitude,support means a lot is affecting me deeply and i need support,Thank you for your kind words—I’m grateful for your trust.
+counselor_booking,i need help dealing with session,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+counselor_booking,i need help dealing with professional help,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+crisis_help,end my life has been really difficult for me to handle,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+peer_support,my friend is affecting me deeply and i need support,It’s kind of you to support your friend. Listening without judgment can help a lot.
+sadness,meaningless has been really difficult for me to handle,I hear your pain. You are not alone and your life has meaning.
+greeting,hello has been really difficult for me to handle,"Hi there, it’s good to hear from you."
+stress_academic,grades is affecting me deeply and i need support,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+resource_request,"tools, i feel worse",Looking for resources is wise. I can point you toward helpful options.
+crisis_help,don't want to live anymore,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+resource_request,apps is affecting me deeply and i need support,Looking for resources is wise. I can point you toward helpful options.
+stress_academic,exams anymore,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+peer_support,how do i communicate with my classmates?,Being present and curious helps. We can explore simple skills for peer conversations.
+greeting,"wanted to check in, i feel worse",Hello! I’m glad you reached out today.
+stress_academic,school stress is affecting me deeply and i need support,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+greeting,"wanted to check in, and it makes me uneasy","Hi there, it’s good to hear from you."
+resource_request,can you give me study resources,Yes here are places to find study materials and guides
+gratitude,much appreciated,Im glad I could be here for you
+resource_request,need information on crisis chat services,You can use your local crisis chat or text line for support
+anxiety,anxious is affecting me deeply and i need support,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+crisis_help,life is pointless is affecting me deeply and i need support,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+anxiety,panic,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+crisis_help,i feel like i might collapse mentally,Please get urgent help right away you are not alone
+gratitude,"support means a lot, and it makes me uneasy",Thank you for your kind words—I’m grateful for your trust.
+peer_support,"support my friend, i feel worse",Your care for your friend is meaningful. Being present can make a difference.
+crisis_help,i cannot cope with my situation and need immediate support,Please reach out for urgent support through a helpline or emergency contact
+sadness,"hopeless, and it makes me uneasy",It takes strength to share this. You matter and your feelings are important.
+counselor_booking,i need help dealing with counselor,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,book anymore,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+anxiety,"losing control, and it makes me uneasy",Anxiety can feel intense. Let’s pause together—you are not alone in this.
+peer_support,can anyone be there for me,Yes I am here for you
+greeting,"hello, and it makes me uneasy",Hello! I’m glad you reached out today.
+resource_request,techniques has been really difficult for me to handle,I’m glad you asked. Here are some support tools and groups you can explore.
+anxiety,fear is affecting me deeply and i need support,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+resource_request,resources has been really difficult for me to handle,Looking for resources is wise. I can point you toward helpful options.
+counselor_booking,therapy,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,professional help,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+resource_request,any phone numbers for student helplines,Yes you can call the student support helpline in your region
+counselor_booking,i need to talk to a professional,Would scheduling time with a counselor help? Steps to book can be shared.
+stress_academic,"grades, and it makes me uneasy","Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+sadness,i need help dealing with meaningless,I hear your pain. You are not alone and your life has meaning.
+stress_academic,i need help dealing with academic pressure,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+anxiety,fear has been really difficult for me to handle,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+resource_request,can you give stress relief exercises,Here are common stress relief exercises you can try
+stress_academic,"school stress, and it makes me uneasy","Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+peer_support,"my friend, i feel worse",Your care for your friend is meaningful. Being present can make a difference.
+anxiety,"fear, i feel worse",Anxiety can feel intense. Let’s pause together—you are not alone in this.
+stress_academic,"assignments, i feel worse","Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+crisis_help,i need help dealing with end my life,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+counselor_booking,book has been really difficult for me to handle,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+peer_support,my friend has anxiety is affecting me deeply and i need support,I admire your compassion. Encouraging them to seek support could be helpful.
+stress_academic,"school stress, i feel worse","Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+sadness,cry is affecting me deeply and i need support,It takes strength to share this. You matter and your feelings are important.
+counselor_booking,therapy is affecting me deeply and i need support,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+peer_support,bro help i need to talk,Im here for you tell me what is on your mind
+peer_support,help someone,It’s kind of you to support your friend. Listening without judgment can help a lot.
+stress_academic,tests anymore,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+sadness,life has no joy has been really difficult for me to handle,I hear your pain. You are not alone and your life has meaning.
+sadness,lonely,It takes strength to share this. You matter and your feelings are important.
+sadness,i need help dealing with broken,That sounds really heavy. Your feelings are valid and you are worthy of care.
+counselor_booking,"therapist, and it makes me uneasy",Acknowledging this need is powerful. I can help you take the first step toward counseling.
+peer_support,"worried about a friend, i feel worse",Your care for your friend is meaningful. Being present can make a difference.
+crisis_help,end my life is affecting me deeply and i need support,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+sadness,i feel lonely and unseen,You are not alone and I am here to listen
+peer_support,my friend anymore,It’s kind of you to support your friend. Listening without judgment can help a lot.
+resource_request,any pdf guides for handling pressure,Here are pdf guides you can download for pressure handling
+stress_academic,grades make me anxious,Grades dont define your worth lets work calmly
+anxiety,feeling panic before exams,Its okay lets take it step by step
+resource_request,help with stress has been really difficult for me to handle,That’s a great step forward. I can share grounding techniques and resources that may help.
+gratitude,big thanks,Glad to be here for you
+peer_support,please stay with me i feel lonely,Of course I am here with you
+counselor_booking,session anymore,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+sadness,empty,That sounds really heavy. Your feelings are valid and you are worthy of care.
+anxiety,"panic, and it makes me uneasy",Anxiety can feel intense. Let’s pause together—you are not alone in this.
+anxiety,anxious anymore,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+peer_support,how do i comfort anymore,It’s kind of you to support your friend. Listening without judgment can help a lot.
+resource_request,support groups has been really difficult for me to handle,Looking for resources is wise. I can point you toward helpful options.
+greeting,hello is affecting me deeply and i need support,"Hi there, it’s good to hear from you."
+gratitude,support means a lot has been really difficult for me to handle,Your gratitude means a lot. I’m glad we could share this space together.
+sadness,i need help dealing with worthless,I hear your pain. You are not alone and your life has meaning.
+gratitude,thanks friend,Youre welcome friend
+greeting,i'm feeling fine today,"Hey, I appreciate you checking in—it means a lot."
+anxiety,i need help dealing with anxious,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+resource_request,hotline anymore,That’s a great step forward. I can share grounding techniques and resources that may help.
+anxiety,i need help dealing with panic,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+gratitude,thanks for listening,It was my pleasure to listen
+resource_request,i want resources on exam preparation,Here are resources on exam preparation and strategies
+stress_academic,projects piling up fast,We can handle them one by one together
+stress_academic,exams is affecting me deeply and i need support,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+counselor_booking,"professional help, i feel worse",It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+resource_request,need info on self care resources,Here are resources for self care practices
+sadness,lonely is affecting me deeply and i need support,It takes strength to share this. You matter and your feelings are important.
+anxiety,i need help dealing with mind racing,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+gratitude,"gratitude, i feel worse",Your gratitude means a lot. I’m glad we could share this space together.
+peer_support,support my friend is affecting me deeply and i need support,Your care for your friend is meaningful. Being present can make a difference.
+stress_academic,i am afraid of failing exams,Fear is natural but you can prepare steadily
+resource_request,where can i find peer support groups,You can join campus peer support groups and community circles
+anxiety,i feel uneasy about whats coming,It is natural lets prepare together
+stress_academic,i need help dealing with grades,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+peer_support,how do i interact better with my peers?,Peer support can help. Would connecting with a support group be useful?
+anxiety,constantly overthinking everything,Take a deep breath we can slow it down
+sadness,"worthless, i feel worse",That sounds really heavy. Your feelings are valid and you are worthy of care.
+crisis_help,i feel like i cannot keep myself safe,Please call your local emergency support immediately
+anxiety,tight chest has been really difficult for me to handle,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+resource_request,"techniques, and it makes me uneasy",Looking for resources is wise. I can point you toward helpful options.
+stress_academic,academic pressure,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+anxiety,i need help dealing with losing control,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+anxiety,losing control is affecting me deeply and i need support,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+crisis_help,don't want to live has been really difficult for me to handle,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+greeting,just wanted to say hello,Hello! I’m glad you reached out today.
+gratitude,grateful anymore,Thank you for your kind words—I’m grateful for your trust.
+greeting,wanted to check in anymore,"Hey, I appreciate you checking in—it means a lot."
+sadness,empty anymore,I hear your pain. You are not alone and your life has meaning.
+gratitude,gratitude,I appreciate you too—your openness makes this meaningful.
+greeting,hello everyone,Hi welcome how can I help
+counselor_booking,i need help dealing with therapy,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+crisis_help,give up,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+peer_support,support my friend,I admire your compassion. Encouraging them to seek support could be helpful.
+stress_academic,school stress anymore,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+resource_request,resources anymore,That’s a great step forward. I can share grounding techniques and resources that may help.
+gratitude,kindness,I appreciate you too—your openness makes this meaningful.
+sadness,i need help dealing with cry,It takes strength to share this. You matter and your feelings are important.
+anxiety,mind racing anymore,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+stress_academic,too many assignments due together,We can break tasks into smaller parts
+crisis_help,life is pointless has been really difficult for me to handle,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+crisis_help,i need help dealing with don't want to live,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+resource_request,support groups anymore,I’m glad you asked. Here are some support tools and groups you can explore.
+gratitude,"support means a lot, i feel worse",I appreciate you too—your openness makes this meaningful.
+stress_academic,assignments,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+resource_request,ways to cope anymore,I’m glad you asked. Here are some support tools and groups you can explore.
+anxiety,my mind wont stop racing,We can find ways to calm your racing thoughts
+stress_academic,academic pressure is affecting me deeply and i need support,"Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+resource_request,"help with stress, i feel worse",I’m glad you asked. Here are some support tools and groups you can explore.
+crisis_help,things are out of control for me,It is important to get immediate support right now
+counselor_booking,"schedule, and it makes me uneasy",Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+sadness,meaningless is affecting me deeply and i need support,It takes strength to share this. You matter and your feelings are important.
+greeting,how are you has been really difficult for me to handle,Hello! I’m glad you reached out today.
+peer_support,my friend has anxiety,It’s kind of you to support your friend. Listening without judgment can help a lot.
+sadness,i am so down today,Im sorry youre down lets talk it through
+gratitude,i need help dealing with gratitude,Your gratitude means a lot. I’m glad we could share this space together.
+crisis_help,can't go on has been really difficult for me to handle,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+stress_academic,tests,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+stress_academic,i need help dealing with assignments,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+resource_request,"support groups, and it makes me uneasy",That’s a great step forward. I can share grounding techniques and resources that may help.
+gratitude,thanks anymore,Thank you for your kind words—I’m grateful for your trust.
+counselor_booking,"session, i feel worse",It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+gratitude,i need help dealing with grateful,I appreciate you too—your openness makes this meaningful.
+gratitude,thanks very much,Always happy to help you
+resource_request,help with stress anymore,I’m glad you asked. Here are some support tools and groups you can explore.
+peer_support,support my friend has been really difficult for me to handle,I admire your compassion. Encouraging them to seek support could be helpful.
+peer_support,need comfort from someone like me,Im here to comfort you
+counselor_booking,"therapist, i feel worse",Acknowledging this need is powerful. I can help you take the first step toward counseling.
+peer_support,i feel alone and want a peer to talk to,You are not alone we can talk here
+crisis_help,can't go on anymore,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+peer_support,how do i comfort,I admire your compassion. Encouraging them to seek support could be helpful.
+stress_academic,my teacher pressure is too high,You are doing your best lets handle pressure calmly
+resource_request,help with stress,That’s a great step forward. I can share grounding techniques and resources that may help.
+crisis_help,kill myself is affecting me deeply and i need support,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+stress_academic,deadlines is affecting me deeply and i need support,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+resource_request,hotline,Looking for resources is wise. I can point you toward helpful options.
+resource_request,share resources for relaxation techniques,You can try breathing exercises and relaxation apps
+crisis_help,i need help dealing with kill myself,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+stress_academic,"grades, i feel worse",Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+gratitude,i need help dealing with thanks,Your gratitude means a lot. I’m glad we could share this space together.
+anxiety,can't breathe anymore,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+anxiety,mind racing has been really difficult for me to handle,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+gratitude,thanks,Thank you for your kind words—I’m grateful for your trust.
+sadness,cry anymore,I hear your pain. You are not alone and your life has meaning.
+peer_support,my friend has been really difficult for me to handle,I admire your compassion. Encouraging them to seek support could be helpful.
+sadness,"broken, i feel worse",It takes strength to share this. You matter and your feelings are important.
+gratitude,appreciate is affecting me deeply and i need support,Your gratitude means a lot. I’m glad we could share this space together.
+gratitude,gratitude has been really difficult for me to handle,I appreciate you too—your openness makes this meaningful.
+crisis_help,"don't want to live, i feel worse",I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+gratitude,thanks has been really difficult for me to handle,I appreciate you too—your openness makes this meaningful.
+anxiety,"tight chest, i feel worse","That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+greeting,wanted to check in,"Hi there, it’s good to hear from you."
+peer_support,my friend has anxiety has been really difficult for me to handle,Your care for your friend is meaningful. Being present can make a difference.
+sadness,worthless anymore,That sounds really heavy. Your feelings are valid and you are worthy of care.
+counselor_booking,session is affecting me deeply and i need support,Acknowledging this need is powerful. I can help you take the first step toward counseling.
+anxiety,i keep worrying about outcomes,I hear you lets focus on what you can control now
+stress_academic,exams,"Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+peer_support,help someone anymore,I admire your compassion. Encouraging them to seek support could be helpful.
+crisis_help,don't want to live,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+resource_request,i need help dealing with support groups,That’s a great step forward. I can share grounding techniques and resources that may help.
+greeting,i need help dealing with wanted to check in,"Hey, I appreciate you checking in—it means a lot."
+greeting,hello,"Hi there, it’s good to hear from you."
+greeting,"hello, i feel worse","Hey, I appreciate you checking in—it means a lot."
+gratitude,"grateful, i feel worse",Your gratitude means a lot. I’m glad we could share this space together.
+crisis_help,suicide,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+crisis_help,kill myself anymore,"Your life has value, and I want you safe. Please connect with crisis support immediately."
+stress_academic,tests has been really difficult for me to handle,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+sadness,i feel broken inside,Im here holding space for your pain
+sadness,worthless is affecting me deeply and i need support,I hear your pain. You are not alone and your life has meaning.
+gratitude,appreciate has been really difficult for me to handle,I appreciate you too—your openness makes this meaningful.
+anxiety,panic anymore,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+gratitude,"appreciate, i feel worse",Thank you for your kind words—I’m grateful for your trust.
+crisis_help,i need help dealing with can't go on,I hear your pain and your safety matters. Please reach out to a crisis line or trusted person immediately—you are not alone.
+anxiety,i need help dealing with overthinking,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+counselor_booking,i need help dealing with appointment,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
+stress_academic,assignments has been really difficult for me to handle,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+stress_academic,"academic pressure, i feel worse","Deadlines feel heavy, but your effort matters. Try a grounding exercise with me."
+anxiety,overthinking,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+sadness,i feel heartbroken,Im here to support you through this heartbreak
+stress_academic,study makes me anxious is affecting me deeply and i need support,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+anxiety,can't breathe,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+stress_academic,"tests, and it makes me uneasy",Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+counselor_booking,"book, and it makes me uneasy",Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,"schedule, i feel worse",Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+sadness,"meaningless, i feel worse",It takes strength to share this. You matter and your feelings are important.
+crisis_help,give up is affecting me deeply and i need support,"What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+resource_request,hotline is affecting me deeply and i need support,I’m glad you asked. Here are some support tools and groups you can explore.
+resource_request,i need help dealing with hotline,I’m glad you asked. Here are some support tools and groups you can explore.
+anxiety,overthinking is affecting me deeply and i need support,I hear your anxiety. Breathing slowly may help—you matter and you’re safe here.
+sadness,"hopeless, i feel worse",That sounds really heavy. Your feelings are valid and you are worthy of care.
+greeting,"how are you, and it makes me uneasy","Hi there, it’s good to hear from you."
+greeting,good night,Good night take care and rest well
+peer_support,worried about a friend is affecting me deeply and i need support,It’s kind of you to support your friend. Listening without judgment can help a lot.
+peer_support,my friend,It’s kind of you to support your friend. Listening without judgment can help a lot.
+counselor_booking,book is affecting me deeply and i need support,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+sadness,i keep crying at night,Im sorry you are going through this I am here
+greeting,hello friend,Hello how are you today
+stress_academic,assignments anymore,Academic stress can feel overwhelming. Let’s pause with a steady breath—you are capable of more than you know.
+sadness,hopeless anymore,That sounds really heavy. Your feelings are valid and you are worthy of care.
+counselor_booking,schedule anymore,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+gratitude,"value your support, and it makes me uneasy",I appreciate you too—your openness makes this meaningful.
+anxiety,losing control anymore,Anxiety can feel intense. Let’s pause together—you are not alone in this.
+gratitude,grateful is affecting me deeply and i need support,Thank you for your kind words—I’m grateful for your trust.
+sadness,hopeless is affecting me deeply and i need support,I hear your pain. You are not alone and your life has meaning.
+resource_request,i want to learn about mental health resources,Here are some campus and online resources to explore.
+stress_academic,homework feels endless,You can tackle homework step by step
+resource_request,"help with stress, and it makes me uneasy",Looking for resources is wise. I can point you toward helpful options.
+counselor_booking,i need help dealing with schedule,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+counselor_booking,i want to book time with a counselor,Reaching out for professional support is a strong step. Let’s explore how you can connect with a therapist.
+stress_academic,"exams, i feel worse","Exams bring pressure, but remember to breathe and take one step at a time—you’re doing your best."
+peer_support,support my friend anymore,Your care for your friend is meaningful. Being present can make a difference.
+peer_support,"my friend has anxiety, and it makes me uneasy",I admire your compassion. Encouraging them to seek support could be helpful.
+resource_request,please share learning materials about anxiety and stress,I’m glad you asked. Here are some support tools and groups you can explore.
+resource_request,i need help dealing with resources,I’m glad you asked. Here are some support tools and groups you can explore.
+greeting,how are you anymore,"Hi there, it’s good to hear from you."
+peer_support,need someone to understand me without judgment,You have me no judgment just support
+anxiety,"anxious, i feel worse","That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+gratitude,i need help dealing with support means a lot,I appreciate you too—your openness makes this meaningful.
+resource_request,apps has been really difficult for me to handle,I’m glad you asked. Here are some support tools and groups you can explore.
+peer_support,can someone hear me out,Yes I am here to listen fully
+anxiety,tight chest is affecting me deeply and i need support,"That sounds overwhelming. Try taking a slow deep breath—in for 4, hold, and out for 6. You’re not alone."
+greeting,wanted to check in anymore,"Hey, I appreciate you checking in—it means a lot."
+gratitude,kindness is affecting me deeply and i need support,I appreciate you too—your openness makes this meaningful.
+crisis_help,"end my life, i feel worse","What you’re feeling is serious. If you are in danger, please contact emergency services right now—you matter deeply."
+crisis_help,"can't go on, and it makes me uneasy","Your life has value, and I want you safe. Please connect with crisis support immediately."
+counselor_booking,professional help anymore,It takes courage to seek help. I can guide you on booking a counselor—you’re not alone.
